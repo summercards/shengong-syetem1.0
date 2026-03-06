@@ -1,0 +1,15 @@
+{
+  "version": "3.1.0",
+  "release_date": "2026-03-06T02:02:59.845959",
+  "files": [
+    "src",
+    "config",
+    "data",
+    "docs",
+    "version.py",
+    "requirements.txt",
+    "setup.bat",
+    "README.md"
+  ],
+  "status": "stable"
+}

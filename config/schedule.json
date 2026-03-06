@@ -1,0 +1,63 @@
+{
+  "schedule_name": "神工系统 V3.1 自动开发计划",
+  "created_at": "2026-03-05T17:56:00+08:00",
+  "interval_minutes": 30,
+  "phases": [
+    {
+      "phase": "P0",
+      "name": "项目初始化",
+      "loops": [
+        {"loop": 1, "name": "开发P0功能", "task_ids": ["P0-1", "P0-2", "P0-3"]},
+        {"loop": 2, "name": "检验P0功能代码", "task_ids": ["P0-1", "P0-2", "P0-3"]},
+        {"loop": 3, "name": "更新日志+验收+推进P1", "task_ids": ["P0验收", "P1准备"]}
+      ]
+    },
+    {
+      "phase": "P1",
+      "name": "核心功能构建",
+      "loops": [
+        {"loop": 1, "name": "开发P1功能", "task_ids": ["P1-1", "P1-1A", "P1-2", "P1-3", "P1-4"]},
+        {"loop": 2, "name": "检验P1功能代码", "task_ids": ["P1-1", "P1-1A", "P1-2", "P1-3", "P1-4"]},
+        {"loop": 3, "name": "更新日志+验收+推进P2", "task_ids": ["P1验收", "P2准备"]}
+      ]
+    },
+    {
+      "phase": "P2",
+      "name": "角色状态管理",
+      "loops": [
+        {"loop": 1, "name": "开发P2功能", "task_ids": ["P2-1", "P2-2", "P2-3", "P2-4"]},
+        {"loop": 2, "name": "检验P2功能代码", "task_ids": ["P2-1", "P2-2", "P2-3", "P2-4"]},
+        {"loop": 3, "name": "更新日志+验收+推进P3", "task_ids": ["P2验收", "P3准备"]}
+      ]
+    },
+    {
+      "phase": "P3",
+      "name": "规划调度细化",
+      "loops": [
+        {"loop": 1, "name": "开发P3功能", "task_ids": ["P3-1", "P3-2", "P3-3"]},
+        {"loop": 2, "name": "检验P3功能代码", "task_ids": ["P3-1", "P3-2", "P3-3"]},
+        {"loop": 3, "name": "更新日志+验收+推进P4", "task_ids": ["P3验收", "P4准备"]}
+      ]
+    },
+    {
+      "phase": "P4",
+      "name": "前端展示细化",
+      "loops": [
+        {"loop": 1, "name": "开发P4功能", "task_ids": ["P4-1", "P4-2", "P4-3", "P4-4"]},
+        {"loop": 2, "name": "检验P4功能代码", "task_ids": ["P4-1", "P4-2", "P4-3", "P4-4"]},
+        {"loop": 3, "name": "更新日志+验收+推进P5", "task_ids": ["P4验收", "P5准备"]}
+      ]
+    },
+    {
+      "phase": "P5",
+      "name": "内容完善与测试",
+      "loops": [
+        {"loop": 1, "name": "开发P5功能", "task_ids": ["P5-1", "P5-2", "P5-3"]},
+        {"loop": 2, "name": "检验P5功能代码", "task_ids": ["P5-1", "P5-2", "P5-3"]},
+        {"loop": 3, "name": "更新日志+验收+项目完成", "task_ids": ["P5验收", "项目完成"]}
+      ]
+    }
+  ],
+  "total_loops": 18,
+  "estimated_hours": 9.0
+}

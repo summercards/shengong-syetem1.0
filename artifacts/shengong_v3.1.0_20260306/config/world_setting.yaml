@@ -1,0 +1,58 @@
+# World Setting Configuration
+# 世界观配置文件
+
+# 项目信息
+project:
+  name: "神工系统"
+  version: "3.1"
+  description: "AI自动写小说系统"
+
+# Logline - 一句话世界观
+logline: "AI自动生成小说的核心系统"
+
+# Genre Rules - 类型规则
+genre_rules:
+  allowed_genres:
+    - fantasy
+    - sci-fi
+    - mystery
+    - romance
+  prohibited_elements:
+    - "抄袭"
+    - "融梗"
+  tone: "专业"
+
+# 自动运行配置
+auto_run:
+  enabled: false
+  max_chapters_per_run: 3
+  pause_on_high_risk: true
+  risk_threshold: 0.7
+
+# Beat Scheduler 配置
+beat_scheduler:
+  story_beats:
+    hook:
+      type: "fixed"
+      value: 1
+    first_payoff:
+      type: "range"
+      min: 2
+      max: 4
+    mini_climax:
+      type: "range"
+      min: 8
+      max: 12
+    arc_climax:
+      type: "range"
+      min: 25
+      max: 35
+
+# 数据库配置
+database:
+  path: "data/story.db"
+
+# 输出配置
+output:
+  format: "markdown"
+  path: "output"

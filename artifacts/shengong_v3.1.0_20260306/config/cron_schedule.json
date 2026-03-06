@@ -1,0 +1,182 @@
+{
+  "schedule": [
+    {
+      "id": 1,
+      "phase": "P0",
+      "loop": 1,
+      "name": "P0-Loop-1",
+      "description": "开发项目初始化功能",
+      "tasks": [
+        "P0-1",
+        "P0-2",
+        "P0-3"
+      ],
+      "start_time": "2026-03-05 18:00",
+      "status": "completed"
+    },
+    {
+      "id": 2,
+      "phase": "P0",
+      "loop": 2,
+      "name": "P0-Loop-2",
+      "description": "检验项目初始化功能代码",
+      "tasks": [],
+      "start_time": "2026-03-05 18:30",
+      "status": "completed"
+    },
+    {
+      "id": 3,
+      "phase": "P0",
+      "loop": 3,
+      "name": "P0-Loop-3",
+      "description": "更新日志+验收+推进P1",
+      "tasks": [],
+      "start_time": "2026-03-05 19:00",
+      "status": "completed"
+    },
+    {
+      "id": 4,
+      "phase": "P1",
+      "loop": 1,
+      "name": "P1-Loop-1",
+      "description": "开发核心功能构建功能",
+      "tasks": [
+        "P1-1",
+        "P1-1A",
+        "P1-2",
+        "P1-3",
+        "P1-4"
+      ],
+      "start_time": "2026-03-05 19:30",
+      "status": "completed"
+    },
+    {
+      "id": 5,
+      "phase": "P1",
+      "loop": 2,
+      "name": "P1-Loop-2",
+      "description": "检验核心功能构建功能代码",
+      "tasks": [],
+      "start_time": "2026-03-05 20:00",
+      "status": "completed"
+    },
+    {
+      "id": 6,
+      "phase": "P1",
+      "loop": 3,
+      "name": "P1-Loop-3",
+      "description": "更新日志+验收+推进P2",
+      "tasks": [],
+      "start_time": "2026-03-05 20:30",
+      "status": "in_progress"
+    },
+    {
+      "id": 7,
+      "phase": "P2",
+      "loop": 1,
+      "name": "P2-Loop-1",
+      "description": "开发角色状态管理功能",
+      "tasks": [
+        "P2-1",
+        "P2-2",
+        "P2-3",
+        "P2-4"
+      ],
+      "start_time": "2026-03-05 21:00",
+      "status": "completed"
+    },
+    {
+      "id": 8,
+      "phase": "P2",
+      "loop": 2,
+      "name": "P2-Loop-2",
+      "description": "检验角色状态管理功能代码",
+      "tasks": [],
+      "start_time": "2026-03-05 21:30",
+      "status": "in_progress"
+    },
+    {
+      "id": 9,
+      "phase": "P2",
+      "loop": 3,
+      "name": "P2-Loop-3",
+      "description": "更新日志+验收+推进P3",
+      "tasks": [],
+      "start_time": "2026-03-05 22:00",
+      "status": "pending"
+    },
+    {
+      "id": 10,
+      "phase": "P3",
+      "loop": 1,
+      "name": "P3-Loop-1",
+      "description": "开发规划调度细化功能",
+      "tasks": [
+        "P3-1",
+        "P3-2",
+        "P3-3"
+      ],
+      "start_time": "2026-03-05 22:30",
+      "status": "completed"
+    },
+    {
+      "id": 11,
+      "phase": "P3",
+      "loop": 2,
+      "name": "P3-Loop-2",
+      "description": "检验规划调度细化功能代码",
+      "tasks": [],
+      "start_time": "2026-03-05 23:00",
+      "status": "pending"
+    },
+    {
+      "id": 12,
+      "phase": "P3",
+      "loop": 3,
+      "name": "P3-Loop-3",
+      "description": "更新日志+验收+推进P4",
+      "tasks": [],
+      "start_time": "2026-03-05 23:30",
+      "status": "pending"
+    },
+    {
+      "id": 13,
+      "phase": "P4",
+      "loop": 1,
+      "name": "P4-Loop-1",
+      "description": "开发前端展示细化功能",
+      "tasks": [
+        "P4-1",
+        "P4-2",
+        "P4-3",
+        "P4-4"
+      ],
+      "start_time": "2026-03-06 00:00",
+      "status": "pending"
+    },
+    {
+      "id": 14,
+      "phase": "P4",
+      "loop": 2,
+      "name": "P4-Loop-2",
+      "description": "检验前端展示细化功能代码",
+      "tasks": [],
+      "start_time": "2026-03-06 00:30",
+      "status": "pending"
+    },
+    {
+      "id": 15,
+      "phase": "P4",
+      "loop": 3,
+      "name": "P4-Loop-3",
+      "description": "更新日志+验收+推进完成",
+      "tasks": [],
+      "start_time": "2026-03-06 01:00",
+      "status": "pending"
+    }
+  ],
+  "total_loops": 15,
+  "interval_minutes": 30,
+  "start_time": "2026-03-05 18:00",
+  "end_time": "2026-03-06 01:00"
+}
